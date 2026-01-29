@@ -1,0 +1,16 @@
+{
+  "name": "stock-trading-platform",
+  "version": "1.0.0",
+  "description": "Stock Trading Platform with Frontend, Backend, and Dashboard",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install && cd ../dashboard && npm install",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "dashboard": "cd dashboard && npm start",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "dev-all": "concurrently \"npm run backend\" \"npm run frontend\" \"npm run dashboard\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
